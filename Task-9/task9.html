@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+            transition: background-color 0.3s ease;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Optional styling for buttons */
+        #redBtn { background-color: red; color: white; }
+        #greenBtn { background-color: green; color: white; }
+        #blueBtn { background-color: blue; color: white; }
+    </style>
+</head>
+
+<body>
+
+    <h1>Background Color Changer</h1>
+
+    <button id="redBtn">Red</button>
+    <button id="greenBtn">Green</button>
+    <button id="blueBtn">Blue</button>
+
+    <script>
+        document.getElementById("redBtn").onclick = function() {
+            document.body.style.backgroundColor = "red";
+        }
+
+        document.getElementById("greenBtn").onclick = function() {
+            document.body.style.backgroundColor = "green";
+        }
+
+        document.getElementById("blueBtn").onclick = function() {
+            document.body.style.backgroundColor = "blue";
+        }
+    </script>
+
+    <!-- Brief Explanation of the Code implemented:
+
+    1. HTML Structure
+
+The page contains:
+
+A main heading: “Background Color Changer”
+
+Three buttons labeled Red, Green, and Blue
+
+Each button has its own id so JavaScript can identify it.
+
+2. CSS Styling
+
+The body is centered using text-align: center.
+
+Padding is added at the top so the content appears lower.
+
+A smooth color change effect is added using:
+
+transition: background-color 0.3s ease;
+
+
+Each button has basic styling and a background color matching its label.
+
+3. JavaScript Functionality
+
+JavaScript selects each button using its id (for example: redBtn, greenBtn, blueBtn).
+
+When a button is clicked, an event triggers and changes the background color of the whole webpage.
+
+Example:
+
+document.body.style.backgroundColor = "red";
+
+
+Similar code is used for the Green and Blue buttons.
+
+Overall Function
+
+When the user clicks any button, JavaScript updates the webpage’s background color instantly, demonstrating how HTML, CSS, and JavaScript work together to change webpage styles dynamically. -->
+
+</body>
+</html>
